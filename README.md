@@ -42,11 +42,10 @@ Raw and processed data are **not** included in this repository.
 | iLISI | How many donors are mixed in each cell's neighbourhood |
 | BRAS | Whether donors are still separated within a cell type |
 
-**Reported, not scored:** PCR comparison (donor variance before vs after integration), LMPP isolated-label F1, and best-cluster F1 for each of the 19 cell types.
 
-**Aggregate scores:** Bio = mean of the 4 biological metrics, Batch = mean of the 3 batch metrics, Overall = 0.6 × Bio + 0.4 × Batch. iLISI and BRAS are computed within each age group (Young1 vs Young2, Aged1 vs Aged2) and averaged, so that differences between young and aged donors are treated as biology and not as a batch effect.
+**Aggregate scores:** Bio = mean of the 4 biological metrics, Batch = mean of the 3 batch metrics, Overall = 0.6 × Bio + 0.4 × Batch. 
 
-**Robustness:** cells are drawn without replacement, so this is subsampling and not bootstrapping. Embeddings and Leiden labels are computed once on all cells and metrics are recomputed on the same cells for all four methods.
+**Robustness:** cells are drawn without replacement, . Embeddings and Leiden labels are computed once on all cells and metrics are recomputed on the same cells for all four methods.
 
 Metrics are computed with `scib-metrics` and `scikit-learn`.
 
@@ -59,14 +58,14 @@ Metrics are computed with `scib-metrics` and `scikit-learn`.
 | MultiVI | 0.736 | 0.763 | 0.754 | 0.621 | 0.574 | **0.994** | 0.981 | 0.523 | 0.784 |
 | Multigrate | 0.722 | **0.845** | 0.737 | 0.606 | 0.558 | 0.988 | 0.972 | 0.716 | 0.847 |
 
-GC = graph connectivity. WNN values for cASW, cLISI, iLISI and BRAS are computed on a diffusion map of its graph and are an approximation.
+
 
 **Main findings**
 
 - No method is best on both scores. WNN and MultiVI conserve cell-type structure best; Multigrate and MOJITOO remove donor effects best.
 - The metric decides the winner: local versus global separation (cLISI vs cASW) and neighbourhood versus within-type donor mixing (iLISI vs BRAS) rank the methods differently.
-- Rankings are stable across subsamples; Multigrate and MOJITOO are tied on the overall score.
-- Differences concentrate in small progenitor types (MOJITOO is best for CMP and MKP, MultiVI for CLP and ProB), and no method cleanly separates HSC from MPP.
+
+
 
 ## Repository structure
 
