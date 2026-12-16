@@ -1,7 +1,7 @@
 # Benchmarking single-cell multi-omic integration methods
 
 Benchmark of four methods for integrating paired single-cell RNA and ATAC data (10x Multiome) from healthy donors in the ReDeeM dataset (Weng et al. 2024, *Nature* 627:389–398, [doi:10.1038/s41586-024-07066-z](https://doi.org/10.1038/s41586-024-07066-z)), carried out as a part of my master thesis at SR-TIGET. The aim is to compare and benchmark WNN, MOJITOO, MultiVI and Multigrate on how well each preserves cell-type structure and removes donor effects.
-consisting of BMMC, HSPC and HSC cells.
+The data consistsof BMMC, HSPC and HSC cells.
 ## Overview
 
 | | |
